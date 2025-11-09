@@ -1,0 +1,17 @@
+{
+  "name": "emoji-bot",
+  "version": "1.0.0",
+  "description": "Telegram Emoji Reply Bot",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.63.0",
+    "telegraf": "^4.16.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
